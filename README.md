@@ -23,6 +23,12 @@ cmake --build build -j
 ./build/rf_tuner            # auto-detects the bridge when you plug it in
 ```
 
+To launch the desktop app from the project directory:
+
+```bash
+./build/rf_tuner
+```
+
 ## Plug and play
 
 - The app watches USB serial ports every second. When one appears it tries
